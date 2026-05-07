@@ -1,0 +1,21 @@
+# Node
+frontend/node_modules
+frontend/dist
+
+# Java
+backend/target
+
+# Env files
+.env
+.env.*
+
+# Docker
+docker-data
+
+# IDE
+.idea
+.vscode
+
+# OS
+.DS_Store
+Thumbs.db
