@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-backgroundcolor: #f6fbff;
+  --color-focusring: #9bc4fb;
+  --color-titlecolor: #83a6e7;
+  --color-titlecolor2: #688ac5;
+  --color-titlecolor3: #405379;
+  --color-componentcolor: #e0f0fd;
+  --color-tagcolor: #bcdafb;
+  --color-bluebutton: #82a8ed;
+  --color-bluebuttonhover: #6692e4;
+  --color-redbutton: #ed7f85;
+  --color-redbuttonhover: #ef5d5d;
+  --color-greenbutton: #6ec087;
+}
